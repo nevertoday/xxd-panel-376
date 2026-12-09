@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 376｜Primary Cut-Out Letters: keeps the photograph true to life and turns its core subject into a Matisse-style cut-out pop letter painting on a warm cream ground. The subject becomes a vivid single-colour silhouette with hard-edge flat colour, hand-cut organic edges, dry-brushed gouache, no inner shading and fine detail lines, pushed to full saturation from the photo's main hue. Stretching diagonally, it overlaps and threads through chunky hand-cut letters rotating through red, yellow, blue and green on a bouncing baseline, balanced by a small corner geometric symbol, slanted handwritten notes and an exclaimed title about a concrete object, action or place (simplified characters when Chinese). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-376 or asks for Matisse cut-out silhouettes or primary hand-cut lettering from a photo.",
+  "short_description": "原色剪纸大字：把照片主体剪成高纯单色大形，穿过暖奶油底上跳动的红黄蓝绿手剪大字",
+  "zh-CN": {
+    "name": "原色剪纸大字",
+    "tagline": "把照片主体剪成高纯单色大形，穿过暖奶油底上跳动的红黄蓝绿手剪大字。",
+    "look": "原照片保持真实摄影风貌，设计一面以暖奶油色底呈现马蒂斯式剪纸波普字画：提炼照片里的核心主体，概括成一块单色剪影大形，色相取自照片主色并推到高纯。画面用硬边平涂、手剪有机边缘和水粉干擦完成，主体不做内部明暗、只用细线点睛，在红黄蓝绿原色的高调强对比里透出明朗雀跃的气息。上下两行粗胖手剪字夹住沿对角线舒展的主体，主体压住并穿过字形、使图文互为图底，对角放一枚小几何符号配重，整组收在版心、天头大于地脚，空白处不添任何装饰。标题取照片里的具体物件、动作或地点写成一句感叹式心声，不写感悟，每字轮换原色、基线跳动，主体旁顺轮廓斜排几行手写小短语，字形像出自同一把剪刀和同一支笔，用到中文时一律写简体。",
+    "traits": [
+      "暖奶油底单色大剪影",
+      "红黄蓝绿手剪粗胖字",
+      "图文穿插互为图底",
+      "硬边平涂与水粉干擦",
+      "斜排手写短语与感叹标题"
+    ],
+    "good": [
+      "轮廓鲜明、带舒展动作或斜向姿态的主体：举手欢呼的人、伸懒腰的猫、奔跑的狗、手举叶片或甜筒",
+      "主色清亮、能推到高纯度的画面：蓝天下的向日葵、海滩花伞、鲜艳水果、单车或风筝",
+      "有具体物件或动作、适合一句直白感叹的日常瞬间：滑板跃起、帆船出海、红白灯塔"
+    ],
+    "poor": [
+      "人物众多、街景杂乱或结构琐碎、提炼不出单一清晰大剪影的画面",
+      "想要写实光影、内部明暗渐变、精细质感或低饱和暗沉色调的需求",
+      "想写抒情长句和人生感悟、在空白处加装饰花纹，或想要规整印刷字体的需求"
+    ]
+  },
+  "en": {
+    "name": "Primary Cut-Out Letters",
+    "tagline": "Turns your subject into a vivid cut-out silhouette threading through bouncing primary hand-cut letters.",
+    "look": "The original photograph keeps its true photographic look, while the design side turns its core subject into a Matisse-style cut-out pop letter painting on a warm cream ground, distilled into one big single-colour silhouette pushed to full saturation from the photo's main hue. Drawn with hard-edge flat colour, hand-cut organic edges and dry-brushed gouache, the silhouette carries no inner shading and uses only a few fine lines for key details, paired with high-key, strongly contrasted primaries that feel bright and buoyant. Two lines of chunky hand-cut letters sandwich the subject as it stretches along a diagonal, overlapping and threading through the type so form and lettering act as each other's figure and ground, balanced by one small geometric symbol in the opposite corner, with the whole group kept inside the type area, more headroom than footroom, and nothing decorative added to the empty margins. The title turns a concrete object, action or place from the photo into one exclaimed inner voice rather than a reflective musing, rotating character by character through red, yellow, blue and green on a bouncing baseline, alongside a few short handwritten phrases slanting along the contour as if cut by the same scissors and drawn by the same pen, using simplified characters whenever Chinese is written.",
+    "traits": [
+      "Single-colour silhouette on warm cream",
+      "Chunky hand-cut primary letters",
+      "Interlocking figure-ground type",
+      "Flat gouache with dry-brushed edges",
+      "Exclaimed title and slanted notes"
+    ],
+    "good": [
+      "A single subject with a clear outline and diagonal movement: someone raising arms, a stretching cat, a running dog, a hand holding a leaf or cone",
+      "Bright photos with a clear main colour that pushes cleanly to full saturation: sunflowers against blue sky, beach umbrellas, vivid fruit, bicycles or kites",
+      "Everyday objects or lively actions that invite a spontaneous exclamation: a leaping skateboarder, a sailboat at sea, a red-and-white lighthouse"
+    ],
+    "poor": [
+      "Crowded scenes, cluttered streets or intricate machinery that cannot reduce to one clear silhouette",
+      "Requests for realistic shading, tonal gradients, fine photographic texture or muted, dark palettes",
+      "Requests for reflective musings, decorative flourishes in the empty margins or crisp digital fonts"
+    ]
+  },
+  "ja": {
+    "name": "原色の切り絵文字",
+    "tagline": "写真の主体を鮮やかな単色の切り絵にまとめ、弾む原色の手切り文字を縫うように組みます。",
+    "look": "元の写真はそのまま自然な写りを保ち、デザイン面は暖かなクリーム色の地にマティス風の切り絵ポップな字画として仕上げ、写真の核となる主体を主色から高彩度へ押し上げた大きな単色シルエットにまとめます。硬い輪郭の平塗りと手切りならではの有機的な縁、ガッシュの乾いたかすれで描き、主体の内側に陰影は付けず要所だけを細い線で引き締め、明度の高い強いコントラストで朗らかで弾む印象をつくります。斜めに伸びる主体を上下二行の太い手切り文字で挟み、文字と形が重なり抜けて図と地を兼ね合い、反対側の角に小さな幾何学記号を一つ置いて釣り合いを取り、全体を版面に収めて天を地より広くとり、余白には装飾を足しません。題は写真の中の具体的な物や動き、場所から感嘆のひと声として起こし、しみじみとした感想は書かず、一文字ごとに赤・黄・青・緑の原色を順に替えて躍るベースラインに並べ、主体の輪郭に沿って短い手書きの句を斜めに添え、同じ鋏とペンから生まれた調子で統一し、中国語を使う場合は簡体字にします。",
+    "traits": [
+      "クリーム地の高彩度単色シルエット",
+      "赤黄青緑の太い手切り文字",
+      "重なり抜ける図と地の構成",
+      "平塗りとガッシュのかすれ縁",
+      "感嘆の題と輪郭沿いの手書き句"
+    ],
+    "good": [
+      "輪郭がはっきりし、伸びやかな動きや斜めの姿勢がある主体：両手を挙げる人、伸びをする猫、走る犬、葉やアイスクリームを持つ手",
+      "主色が明るく高彩度に映える写真：青空のひまわり、色とりどりのビーチパラソル、鮮やかな果物、自転車や凧",
+      "具体的な物や動きがあり素直な感嘆が似合う場面：スケートボードの跳躍、海上のヨット、赤白の灯台"
+    ],
+    "poor": [
+      "人混みや雑多な街並み、細部が入り組んで一つの大きなシルエットにまとめにくい写真",
+      "写実的な陰影や滑らかな階調、細かい質感、彩度を抑えた暗い色調を求める場合",
+      "しみじみとした感想文や余白への装飾、整ったデジタル書体を入れたい場合"
+    ]
+  },
+  "ko": {
+    "name": "원색 오리기 큰글자",
+    "tagline": "사진 속 주체를 선명한 단색 종이오리기로 다듬어 통통 튀는 원색 손오리기 큰글자 사이를 가로지르게 엮습니다.",
+    "look": "원래 사진은 실제 촬영된 모습을 그대로 살리고, 디자인 면은 따뜻한 크림색 바탕 위에 마티스풍 종이오리기 팝 글자 그림으로 꾸며 사진의 핵심 주체를 주색에서 높은 채도로 끌어올린 커다란 단색 실루엣으로 간추립니다. 또렷한 경계의 평칠과 손으로 오린 자연스러운 가장자리, 과슈의 마른 붓질로 표현하며, 주체 안쪽에는 명암을 넣지 않고 핵심만 가는 선으로 짚어 높고 선명한 대비 속에 밝고 경쾌한 기분을 전합니다. 대각선으로 뻗은 주체를 위아래 두 줄의 뭉툭한 손오리기 글자가 감싸고, 주체가 글자 위를 누르며 통과해 그림과 글자가 서로 전경과 배경이 되며, 반대편 모서리에 작은 기하 기호 하나를 두어 균형을 맞추고, 전체를 판면 안에 모아 위 여백을 아래보다 넓게 두되 빈자리에는 어떤 장식도 더하지 않습니다. 제목은 사진 속 구체적인 사물이나 동작, 장소에서 끌어낸 감탄 한마디로 적고 감상은 쓰지 않으며, 글자마다 빨강·노랑·파랑·초록 원색을 차례로 바꾸어 뛰노는 기준선 위에 얹고, 주체 윤곽을 따라 짧은 손글씨 문구를 비스듬히 곁들여 같은 가위와 같은 펜에서 나온 결을 이루며 중국어를 쓸 때는 간체자로 적습니다.",
+    "traits": [
+      "크림 바탕의 고채도 단색 실루엣",
+      "빨강·노랑·파랑·초록 손오리기 큰글자",
+      "그림과 글자가 얽히는 전경·배경",
+      "평칠과 과슈 마른 붓질의 손오린 가장자리",
+      "감탄 제목과 윤곽을 따른 손글씨 문구"
+    ],
+    "good": [
+      "윤곽이 분명하고 시원한 동작이나 대각선 자세가 있는 주체: 두 팔을 든 사람, 기지개 켜는 고양이, 달리는 개, 잎사귀나 아이스크림을 든 손",
+      "주색이 뚜렷해 높은 채도로 끌어올리기 좋은 사진: 파란 하늘 아래 해바라기, 알록달록한 해변 파라솔, 선명한 과일, 자전거와 연",
+      "구체적인 물건이나 움직임이 있어 즉흥적인 감탄이 어울리는 순간: 스케이트보드 점프, 바다 위 요트, 빨강·하양 등대"
+    ],
+    "poor": [
+      "사람이 많거나 거리가 복잡해 하나의 뚜렷한 큰 실루엣으로 간추리기 어려운 사진",
+      "사실적인 명암, 부드러운 그라데이션, 세밀한 질감이나 차분하고 어두운 색조를 원하는 경우",
+      "감상적인 긴 문구, 여백을 채우는 장식 요소, 반듯한 디지털 글꼴을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "حروف مقصوصة بالألوان الأساسية",
+    "tagline": "يحوّل العنصر في صورتك إلى ظلّ مقصوص فاقع يتداخل مع حروف يدوية متراقصة بالألوان الأساسية.",
+    "look": "تحافظ الصورة الأصلية على مظهرها الفوتوغرافي الصادق، بينما يقدّم جانب التصميم لوحة حروف بوب مقصوصة على طراز ماتيس فوق أرضية كريمية دافئة، فيختزل العنصر الأساسي في ظلّ كبير أحادي اللون يُؤخذ لونه من اللون الغالب في الصورة ويُدفع إلى أقصى درجات التشبّع. يُرسم الشكل بتلوين مسطّح حاد الحواف وقصّ يدوي عضوي وملمس غواش بفرشاة جافة، بلا تظليل داخلي، مع خطوط رفيعة قليلة لإبراز التفاصيل المفتاحية، فتمنح الألوان الساطعة عالية التباين إحساساً مشرقاً ومبتهجاً. يحصر سطران من الحروف اليدوية السميكة العنصر الممتد على طول القطر، فيتراكب الشكل مع الحروف ويتخللها ليغدو كل منهما وجهاً وأرضية للآخر، ويعادل التوازن رمز هندسي صغير واحد في الزاوية المقابلة، وتبقى المجموعة كلها داخل حيز التصميم مع هامش علوي أوسع من السفلي ومن دون أي زخرفة في الفراغات. يُصاغ العنوان من شيء ملموس أو حركة أو مكان في الصورة على هيئة صيحة وجدانية عفوية بلا خواطر تأملية، وتتبدّل ألوان الحروف واحداً تلو الآخر بين الأحمر والأصفر والأزرق والأخضر على سطر متراقص، وترافقها عبارات قصيرة مكتوبة بخط اليد مائلة بمحاذاة محيط العنصر، وكأن الحروف والأشكال خرجت من المقص نفسه والقلم نفسه، وتُكتب الصينية بالأحرف المبسطة عند استخدامها.",
+    "traits": [
+      "ظلّ أحادي اللون مشبع على أرضية كريمية",
+      "حروف يدوية سميكة بالألوان الأساسية",
+      "تداخل الشكل والحرف كوجه وأرضية",
+      "تلوين مسطّح وحواف مقصوصة بغواش جاف",
+      "عنوان تعجّبي وعبارات مائلة بخط اليد"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط بحركة ممدودة أو وضعية قطرية: شخص يرفع ذراعيه، قطة تتمطّى، كلب يركض، يد تحمل ورقة أو مثلّجات",
+      "صور مشرقة ذات لون رئيسي واضح يسهل دفعه إلى أقصى التشبّع: عبّاد شمس أمام سماء زرقاء، مظلات شاطئ، فواكه زاهية، دراجة أو طائرة ورقية",
+      "أغراض يومية أو لحظات حيوية تليق بها صيحة عفوية: قفزة بلوح تزلّج، قارب شراعي في البحر، منارة باللونين الأحمر والأبيض"
+    ],
+    "poor": [
+      "المشاهد المزدحمة أو الشوارع المتشابكة أو الآلات المعقّدة التي لا تُختزل في ظلّ واحد واضح",
+      "طلب تظليل واقعي أو تدرّجات ناعمة أو تفاصيل فوتوغرافية دقيقة أو ألوان داكنة هادئة",
+      "طلب عبارات تأملية طويلة أو زخارف تملأ الهوامش الفارغة أو خطوط رقمية هندسية منتظمة"
+    ]
+  }
+}
