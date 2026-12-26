@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 376"
-  short_description: "原色剪纸大字：把照片主体剪成高纯单色大形，穿过暖奶油底上跳动的红黄蓝绿手剪大字"
+  short_description: "彩字夹剪影·马蒂斯剪纸·波普小海报：把照片主体剪成高纯单色大形，穿过暖奶油底上跳动的红黄蓝绿手剪大字"
   default_prompt: "Use $xxd-panel-376 to turn my photo into Primary Cut-Out Letters artwork."

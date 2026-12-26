@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 376｜Primary Cut-Out Letters: keeps the photograph true to life and turns its core subject into a Matisse-style cut-out pop letter painting on a warm cream ground. The subject becomes a vivid single-colour silhouette with hard-edge flat colour, hand-cut organic edges, dry-brushed gouache, no inner shading and fine detail lines, pushed to full saturation from the photo's main hue. Stretching diagonally, it overlaps and threads through chunky hand-cut letters rotating through red, yellow, blue and green on a bouncing baseline, balanced by a small corner geometric symbol, slanted handwritten notes and an exclaimed title about a concrete object, action or place (simplified characters when Chinese). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-376 or asks for Matisse cut-out silhouettes or primary hand-cut lettering from a photo.",
-  "short_description": "原色剪纸大字：把照片主体剪成高纯单色大形，穿过暖奶油底上跳动的红黄蓝绿手剪大字",
+  "short_description": "彩字夹剪影·马蒂斯剪纸·波普小海报：把照片主体剪成高纯单色大形，穿过暖奶油底上跳动的红黄蓝绿手剪大字",
   "zh-CN": {
-    "name": "原色剪纸大字",
+    "name": "彩字夹剪影·马蒂斯剪纸·波普小海报",
+    "old_name": "原色剪纸大字",
+    "open": "见过剪刀咔嚓剪出来的画吗？红黄蓝绿的粗胖大字上下排开，一字换一色，中间整块纯色剪影直接压进字里。",
+    "points": [
+      {
+        "title": "一身绿毛单留粉舌头",
+        "text": "草地雪纳瑞那张，灰黑小狗跟着草坪涂成纯绿剪影，单给嘴边吐出的舌头留了粉红。满屏红黄蓝绿里多出这一小点暖粉，小狗张嘴哈气的滑稽劲儿立刻出来，整块绿影还是干净的一片。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "大字专给主角垫脚",
+        "text": "山坡起跳那张，两行英文粗字不躲主角，高举的手按进蓝「M」，垂下的脚踩进黄「H」。有了上下两处着力点，半空里的人看着就不飘，整块剪影和两行大字也咬得紧紧的。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "先做主角，再排大字。主角取原图主色提纯，压成无明暗的单色剪影，用底色细线点睛；上下排红黄蓝绿逐字换色的粗胖大字，让主角压住并穿过字形，图文一下就咬成了整体。",
+    "trick_prompt": "暖奶油底水粉剪纸海报，主体为无明暗高纯单色剪影，底色细线点睛；上下两行红黄蓝绿逐字换色的粗胖手剪字，主体压住并穿过文字，带干擦肌理。",
+    "when": "肢体舒展、动作放得开的照片：跳起的人、伸懒腰的猫、展翅的鸟、腾空的滑板。",
     "tagline": "把照片主体剪成高纯单色大形，穿过暖奶油底上跳动的红黄蓝绿手剪大字。",
     "look": "原照片保持真实摄影风貌，设计一面以暖奶油色底呈现马蒂斯式剪纸波普字画：提炼照片里的核心主体，概括成一块单色剪影大形，色相取自照片主色并推到高纯。画面用硬边平涂、手剪有机边缘和水粉干擦完成，主体不做内部明暗、只用细线点睛，在红黄蓝绿原色的高调强对比里透出明朗雀跃的气息。上下两行粗胖手剪字夹住沿对角线舒展的主体，主体压住并穿过字形、使图文互为图底，对角放一枚小几何符号配重，整组收在版心、天头大于地脚，空白处不添任何装饰。标题取照片里的具体物件、动作或地点写成一句感叹式心声，不写感悟，每字轮换原色、基线跳动，主体旁顺轮廓斜排几行手写小短语，字形像出自同一把剪刀和同一支笔，用到中文时一律写简体。",
     "traits": [
